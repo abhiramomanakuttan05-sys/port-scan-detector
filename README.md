@@ -1,5 +1,6 @@
 # SentinelAI - AI Intrusion Detection System
 For educational use only, test only on your own network 
+
 An AI-powered Network Intrusion Detection System that monitors live system traffic, detects anomalies using Machine Learning, and automatically responds to threats.
 
 ## Features
